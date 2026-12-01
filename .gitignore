@@ -1,0 +1,10 @@
+out/
+*.gcode
+*.stl
+*.jpg
+*.png
+__pycache__/
+.githooks/local-patterns.txt
+!images/
+!images/*.png
+!images/*.jpg
